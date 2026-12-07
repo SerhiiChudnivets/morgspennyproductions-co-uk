@@ -1,7 +1,7 @@
 {
   "name": "https://morgspennyproductions.co.uk/",
   "site_name": "Non GamStop Casino 2026 – Best Casinos Not on GamStop UK",
-  "html_head": "",
+  "html_head": "<meta name=\"google-site-verification\" content=\"Y8s7QyVZglg9I8x1Hen8BnckvUpv1k0ix9nZ12hEyzs\" />\n<link rel=\"canonical\" href=\"https://morgspennyproductions.co.uk/about-me/\">\n<link rel=\"alternate\" href=\"https://morgspennyproductions.co.uk/about-me/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://morgspennyproductions.co.uk/about-me/\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://morgspennyproductions.co.uk/about-me/\" hreflang=\"x-default\">",
   "template": "review",
   "language_code": "en",
   "allow_indexing": false,
@@ -133,8 +133,8 @@
   ],
   "FAQ": null,
   "url": "morgspennyproductions.co.uk",
-  "_generated_at": "2026-12-07T14:30:26.923Z",
+  "_generated_at": "2026-12-07T15:07:10.926Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-07T14:30:31.977Z",
-  "_deploy_trigger": "0pff0m"
+  "_last_deploy": "2026-12-07T15:07:11.673Z",
+  "_deploy_trigger": "e8nu9p"
 }
