@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"Y8s7QyVZglg9I8x1Hen8BnckvUpv1k0ix9nZ12hEyzs\" />\n<link rel=\"canonical\" href=\"https://morgspennyproductions.co.uk/about-me/\">\n<link rel=\"alternate\" href=\"https://morgspennyproductions.co.uk/about-me/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://morgspennyproductions.co.uk/about-me/\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://morgspennyproductions.co.uk/about-me/\" hreflang=\"x-default\">",
   "template": "review",
   "language_code": "en",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -172,8 +172,8 @@
   ],
   "FAQ": null,
   "url": "morgspennyproductions.co.uk",
-  "_generated_at": "2026-12-07T15:23:05.093Z",
+  "_generated_at": "2026-12-08T07:00:32.637Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-07T15:23:05.859Z",
-  "_deploy_trigger": "4x8vix"
+  "_last_deploy": "2026-12-08T07:00:33.346Z",
+  "_deploy_trigger": "bqu83x"
 }
